@@ -1,0 +1,17 @@
+{
+    "short_name": "Fiados",
+    "name": "Control de Fiados",
+    "icons": [
+        {
+            "src": "https://cdn-icons-png.flaticon.com/512/3061/3061400.png",
+            "type": "image/png",
+            "sizes": "512x512",
+            "purpose": "any maskable"
+        }
+    ],
+    "start_url": "index.html",
+    "background_color": "#f8f9fa",
+    "theme_color": "#3a86ff",
+    "display": "standalone",
+    "orientation": "portrait"
+}
